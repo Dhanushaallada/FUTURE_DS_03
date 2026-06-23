@@ -1,0 +1,20 @@
+Marketing Funnel Analysis
+
+1. Total Leads: 842
+
+2. online_medium generated the highest number of leads (332).
+
+3. online_big and industry are the next strongest lead sources.
+
+4. online_top and other generated the fewest leads.
+
+5. Most leads come from online channels, indicating digital marketing is the primary acquisition source.
+
+Recommendations:
+- Increase investment in online_medium campaigns.
+- Analyze successful online_big campaigns and replicate them.
+- Review low-performing channels such as online_top and other.
+- Focus marketing efforts on high-converting digital channels.
+
+MARKETING FUNNEL INSIGHTS
+Total Leads: 842

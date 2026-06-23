@@ -1,0 +1,24 @@
+MARKETING FUNNEL ANALYSIS REPORT
+
+Dataset: marketing_funnel.csv
+
+Objective:
+Analyze marketing funnel data to identify lead generation performance.
+
+Key Findings:
+- Total Leads: 842
+- Highest Lead Source: online_medium
+- Lowest Lead Source: other
+- Majority of leads originate from online channels.
+
+Business Recommendations:
+1. Increase focus on online_medium campaigns.
+2. Optimize high-performing online channels.
+3. Reduce spending on low-performing channels.
+4. Improve lead nurturing for better conversions.
+
+Files Included:
+- Dataset/marketing_funnel.csv
+- Dashboard/lead_type_distribution.png
+- Insights/Insights.txt  
+- Python_code/funnel_analysis.py
